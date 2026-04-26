@@ -35,10 +35,10 @@ This repository provides an easy way to get started with Hermes Agent without cl
 
 ```bash
 # Pull the image from Docker Hub
-docker pull sksaifuddin/hermes-agent-docker-vps:latest
+docker pull shaiksaifuddin/hermes-agent-docker-vps:latest
 
 # Run the container
-docker run -d --name hermes-vps -p 2222:22 sksaifuddin/hermes-agent-docker-vps:latest
+docker run -d --name hermes-vps -p 2222:22 shaiksaifuddin/hermes-agent-docker-vps:latest
 
 # SSH into the container
 ssh hermes@localhost -p 2222
@@ -151,7 +151,7 @@ Then try connecting again.
 ### Installation Script Fails
 Make sure you're running the latest image that includes all dependencies:
 ```bash
-docker pull sksaifuddin/hermes-agent-docker-vps:latest
+docker pull shaiksaifuddin/hermes-agent-docker-vps:latest
 ```
 
 ## 📝 Customization
