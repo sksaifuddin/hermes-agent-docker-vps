@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  hermes-vps:
+    image: hermes-agent-vps:latest
+    container_name: hermes-vps
+    ports:
+      - "2222:22"
+    restart: unless-stopped
+    environment:
+      - TERM=xterm-256color
+    volumes:
+      - hermes-workspace:/home/hermes
+    networks:
+      - hermes-network
+
+volumes:
+  hermes-workspace:
+    driver: local
+
+networks:
+  hermes-network:
+    driver: bridge
